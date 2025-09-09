@@ -1,0 +1,26 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+https://portal.test.corsearch.com/,5,941,813,1401,229.95,0.000%,.24052,0.42,0.09,1779.8
+https://auth.test.corsearch.com/oauth2/authorize,5,1128,940,1676,277.05,0.000%,.17113,0.96,0.58,5770.0
+signin-oidc-cgp,5,1368,1133,1638,192.64,0.000%,.10477,4.30,0.60,42003.6
+"https://portal-aws.corsearch-dev.com/O/DestroyInboxSession?AppSessionKey=&AppType=INB,SCR&_=1723093531247",5,266,253,272,6.91,0.000%,.10740,0.06,0.11,568.0
+https://portal-aws.corsearch-dev.com/O/Inbox,5,429,335,534,77.54,0.000%,.10708,3.73,0.12,35700.0
+https://portal-aws.corsearch-dev.com/O/InboxScreenings,5,490,270,865,232.32,0.000%,.10730,10.20,0.13,97368.0
+https://portal-aws.corsearch-dev.com/SL/GetToolTip?areaName=ToolTipInboxCurrentOptionsScreening&fieldName=ShareIcon&_=1723093536870,5,261,252,270,5.88,0.000%,.10822,0.06,0.11,557.0
+https://portal-aws.corsearch-dev.com/SL/GetToolTip?areaName=ToolTipInboxCurrentOptionsScreening&fieldName=DeleteIconRedX&_=1723093536901,5,266,257,278,7.06,0.000%,.10819,0.06,0.11,558.0
+https://portal-aws.corsearch-dev.com/O/InboxUserActivityLog?clickedArea=StartNewScreening&AppType=INB%2CSCR&AppSessionKey=16a498fa-3e10-4beb-9476-888b07e68301&_=1723093538871,5,271,259,282,8.61,0.000%,.10818,0.06,0.12,583.0
+"https://portal-aws.corsearch-dev.com/O/DestroyInboxSession?AppSessionKey=16a498fa-3e10-4beb-9476-888b07e68301&AppType=INB,SCR&_=1723093538875",5,357,269,454,76.90,0.000%,.10796,0.06,0.11,568.0
+https://portal.test.corsearch.com/O/OrderMain,5,330,289,457,63.83,0.000%,.10831,2.07,0.11,19533.2
+https://portal.test.corsearch.com/O/OrderFavorites,5,373,292,610,119.45,0.000%,.10834,2.26,0.10,21374.6
+https://portal.test.corsearch.com/O/UpdateSavedOrdersCount?AppType=ORD%2CFAV&AppSessionKey=c541b99f-5fa7-47bf-a8a1-47d75fa79cac&_=1752719101207,5,301,261,328,25.98,0.000%,.10836,0.06,0.10,563.2
+https://portal.test.corsearch.com/SL/GetLocalizationText?areaName=OrderOnlineview&fieldName=OrderOnline&AppType=ORD%2CFAV&AppSessionKey=c541b99f-5fa7-47bf-a8a1-47d75fa79cac&_=1752719101232,5,268,262,274,5.08,0.000%,.10793,0.06,0.10,565.0
+https://portal.test.corsearch.com/O/OrderPOCA,5,379,288,598,116.31,0.000%,.10951,2.48,0.10,23222.0
+https://portal.test.corsearch.com/O/UpdateSavedOrdersCount?AppType=ORD%2CPCA&AppSessionKey=c541b99f-5fa7-47bf-a8a1-47d75fa79cac&_=1752719103449,5,271,261,279,6.59,0.000%,.11023,0.06,0.10,563.2
+https://portal.test.corsearch.com/SL/GetLocalizationText?areaName=OrderOnlineview&fieldName=OrderOnline&AppType=ORD%2CPCA&AppSessionKey=c541b99f-5fa7-47bf-a8a1-47d75fa79cac&_=1752719103468,5,266,256,275,7.76,0.000%,.11029,0.06,0.11,565.0
+https://portal.test.corsearch.com/O/OrderOnlineAddUpdateMark,30,287,255,871,108.54,0.000%,.61153,0.34,0.58,563.0
+https://portal.test.corsearch.com/O/AddMarkOrderOnline?subAppType=PCA&AppType=ORD%2CPCA&AppSessionKey=c541b99f-5fa7-47bf-a8a1-47d75fa79cac&_=1752719115764,25,295,256,841,112.09,0.000%,.51765,1.84,0.48,3639.0
+https://portal.test.corsearch.com/O/SubmitPOCASearch,5,1126,807,1745,369.25,0.000%,.10927,0.08,0.11,703.0
+https://portal.test.corsearch.com/SL/GetDynamicAlertLng?areaName=POCASearch&fieldName=POCASubmitMsg&headerName=&LangCode=&AppType=ORD%2CPCA&AppSessionKey=c541b99f-5fa7-47bf-a8a1-47d75fa79cac&_=1752719125157,5,263,253,274,6.84,0.000%,.11295,0.08,0.11,749.0
+https://portal.test.corsearch.com/SL/GetDynamicBtnText?btnType=YesNo&AppType=ORD%2CPCA&AppSessionKey=c541b99f-5fa7-47bf-a8a1-47d75fa79cac&_=1752719125713,5,263,254,277,9.01,0.000%,.11303,0.06,0.10,559.0
+Test,5,12831,11520,14600,1164.00,0.000%,.04538,12.21,1.67,275425.6
+Debug Sampler,5,2,1,4,1.02,0.000%,.11373,1.52,0.00,13651.4
+TOTAL,165,777,1,14600,2163.66,0.000%,1.49592,24.99,3.34,17106.1

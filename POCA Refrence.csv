@@ -1,0 +1,11 @@
+PocaCat,PocaSearchType,IsRestrictedThreshold,PocaThreshold,PocaReference
+REG,499,true,95,QA TEST - REG - 95
+BRS,501,false,70,QA TEST - BRS - 70
+REG,498,false,70,QA TEST - REG - 70
+BRS,502,true,80,QA TEST - BRS - 80
+REG,497,false,60,QA - TEST - REG - 60
+REG,500,true,75,QA - TEST - REG - 75
+BRS,503,false,85,QA - TEST - BRS - 85
+BRS,504,true,65,QA - TEST - BRS - 65
+REG,497,true,70,QA - TEST - REG - 70
+REG,500,false,65,QA - TEST - REG - 65

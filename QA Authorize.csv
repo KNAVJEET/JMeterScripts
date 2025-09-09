@@ -1,0 +1,2 @@
+client_id,tenant_id,redirect_uri
+7a078883-2d49-49e3-b099-34c41055cd9f,fbdd8221-e868-43eb-ba76-1571a02002b7,https://portal.test.corsearch.com/signin-oidc-cgp
